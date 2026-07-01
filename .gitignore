@@ -1,0 +1,5 @@
+attendance-ui/node_modules/
+group-attendance/dataset/
+group-attendance/uploads/
+*.pkl
+*.jpg
